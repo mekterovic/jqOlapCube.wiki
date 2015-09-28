@@ -46,7 +46,9 @@ For example:
                    URL: "./repository/save/", 
                    Form: '<form>Query name: <input type="text" name="queryname"></form>' 
                   } 
-         , onError: function (errorThrown, mdx) { alert(errorThrown); }});}); 
+         , onError: function (errorThrown, mdx) { alert(errorThrown); }
+        });
+    }); 
 
 
 
