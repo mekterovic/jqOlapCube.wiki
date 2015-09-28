@@ -20,3 +20,28 @@ If you want to provide a translation, also include the translation file (AFTER t
 
 Otherwise, default english terms will be used.
 
+# Creating and configuring a jqOlapCube instance 
+
+JqOlapCube requires a div in the page HTML. 
+`<div id=“CubeBrowser“>jqOlapCube 1.0.0.0. plugin demo </div> `
+Finally after loading all the resources the plugin can be initialised. 
+`$('#CubeBrowser').jqOlapCube( [configuration-object] ); `
+For example: 
+
+`$(document).ready(function () { `
+  `$('#CubeBrowser').jqOlapCube({ `
+     `CubeName: 'Analysis Services Tutorial', `
+     `DiscoverMetadataURL: './discover/metadata', `
+     `DiscoverLevelMembersURL: './discover/levelmembers', `
+     `ExecuteURL: "./execute/execute/", `
+     `CsvURL: "./execute/getcsv/", `
+     `SaveMdx: { `
+               `URL: "./repository/save/", `
+               `Form: '<form>Query name: <input type="text" name="queryname"></form>' `
+              `} `
+     `, onError: function (errorThrown, mdx) { alert(errorThrown); }});}); `
+
+
+The following table shows the configuration object. 
+
+![](http://i.imgur.com/TrPT5Eo.jpg)
