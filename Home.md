@@ -36,17 +36,29 @@ For example:
 
 
 `$(document).ready(function () { `
+
   `$('#CubeBrowser').jqOlapCube({ `
+
      `CubeName: 'Analysis Services Tutorial', `
+
      `DiscoverMetadataURL: './discover/metadata', `
+
      `DiscoverLevelMembersURL: './discover/levelmembers', `
+
      `ExecuteURL: "./execute/execute/", `
+
      `CsvURL: "./execute/getcsv/", `
+
      `SaveMdx: { `
+
                `URL: "./repository/save/", `
+
                `Form: '<form>Query name: <input type="text" name="queryname"></form>' `
+
               `} `
+
      `, onError: function (errorThrown, mdx) { alert(errorThrown); }});}); `
+
 
 
 The following table shows the configuration object. 
