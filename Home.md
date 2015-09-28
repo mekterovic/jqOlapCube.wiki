@@ -2,7 +2,9 @@
 jqCube is a jQuery plugin, so you have to include jQuery core & ui, eg:
 
 `<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>`
+
 `<script type="text/javascript" src="http://code.jquery.com/ui/1.10.0/jquery-ui.js"></script>`
+
 `<link rel="stylesheet" href="http://code.jquery.com/ui/1.10.0/themes/base/jquery-ui.css" />`
 
 an then you have to include the jstree component (I've used v1.0 fix2), eg:
